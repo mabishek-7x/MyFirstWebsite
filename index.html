@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile Recharge Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Mobile Recharge Shop</h1>
+        <p class="subtitle">Fast and Easy Mobile Recharge</p>
+
+        <form id="rechargeForm">
+
+            <label>Mobile Number</label>
+            <input type="text" id="mobile"
+                   placeholder="Enter 10-digit number"
+                   maxlength="10" required>
+
+            <label>Select Operator</label>
+            <select id="operator" required>
+                <option value="">Choose Operator</option>
+                <option value="Jio">Jio</option>
+                <option value="Airtel">Airtel</option>
+                <option value="Vi">Vi</option>
+                <option value="BSNL">BSNL</option>
+            </select>
+
+            <label>Select Recharge Plan</label>
+            <select id="plan" required>
+                <option value="">Choose Plan</option>
+                <option value="199">₹199 - 28 Days</option>
+                <option value="299">₹299 - 28 Days</option>
+                <option value="399">₹399 - 56 Days</option>
+                <option value="599">₹599 - 84 Days</option>
+            </select>
+
+            <button type="submit">Recharge Now</button>
+
+        </form>
+
+        <div id="receipt" class="receipt">
+            <h2>Recharge Receipt</h2>
+            <p id="receiptDetails"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
